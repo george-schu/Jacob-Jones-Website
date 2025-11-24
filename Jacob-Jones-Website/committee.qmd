@@ -1,0 +1,70 @@
+---
+title: "The Committee"
+---
+
+# The Committee
+
+The USS *Jacob Jones* Monument Project is led by a volunteer committee of community members, veterans, historians, and partners working together to bring this vision to life.
+
+<hr class="steel-divider">
+
+> **Note:** The names and roles below are placeholders. Replace with actual committee members and advisors.
+
+## Leadership
+
+<div class="card-grid mt-3">
+
+<div class="card-ghost">
+### [Name], Chair  
+Brief description of background and connection to Cape May and the project.
+</div>
+
+<div class="card-ghost">
+### [Name], Vice Chair  
+Brief description of background and role in guiding the monument effort.
+</div>
+
+<div class="card-ghost">
+### [Name], Treasurer  
+Brief description of financial/administrative expertise.
+</div>
+
+<div class="card-ghost">
+### [Name], Secretary  
+Brief description of organizational and communications role.
+</div>
+
+</div>
+
+---
+
+## Members & Advisors
+
+- [Name], Historian / Naval Research  
+- [Name], Veteran / Military Liaison  
+- [Name], Design & Architecture Advisor  
+- [Name], Community Outreach & Education  
+- [Name], Development & Philanthropy  
+- [Name], Municipal & Regulatory Liaison  
+
+---
+
+## Partners
+
+We gratefully acknowledge the collaboration and support of:
+
+- Local veterans’ organizations  
+- Cape May civic and cultural groups  
+- Historical societies and archival partners  
+- Maritime and naval heritage organizations  
+
+(Partner names and logos can be added here as they are confirmed.)
+
+---
+
+## Contact the Committee
+
+For general questions, media inquiries, or partnership interest:
+
+- Email: **info@example.org**  
+- Subject line: *USS Jacob Jones Monument*

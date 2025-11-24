@@ -1,0 +1,181 @@
+---
+title: "Home"
+format:
+  html:
+    toc: false
+---
+
+<div class="hero">
+
+<div class="hero-coords coords">
+38°45’N, 74°52’W
+</div>
+
+<div class="hero-content">
+<h1 class="hero-title">USS <em>Jacob Jones</em> Monument Project</h1>
+<p class="hero-subtitle">
+Honoring courage, preserving history, and inspiring future generations through a powerful new monument in Cape May, New Jersey.
+</p>
+
+<div class="hero-buttons">
+<a href="donate.qmd" class="btn btn-primary btn-lg">Donate</a>
+<a href="design.qmd" class="btn btn-outline-light btn-lg">See the Design</a>
+</div>
+</div>
+
+</div>
+
+## Why This Monument Matters
+
+<hr class="steel-divider">
+
+On February 28, 1942, the USS *Jacob Jones* (DD-130) became the first U.S. Navy destroyer sunk by a German U-boat after America’s entry into World War II. She went down just 20 miles off Cape May. Local Coast Guardsmen rescued the survivors. Cape May treated the injured. This is our story.
+
+For more than 80 years, this story has been largely invisible in Cape May’s physical landscape. The USS *Jacob Jones* Monument Project will change that—creating a bold, permanent tribute that honors the ship, her crew, and the community that answered the call.
+
+::: {.row .mt-4}
+::: {.col-md-6}
+### A Cape May Story
+
+- Coast Guardsmen launched into freezing seas to rescue survivors.  
+- Injured sailors were treated at the Cape May Naval Air Station infirmary.  
+- Local citizens rallied to support the wounded and the grieving.
+
+Cape May was not just a witness—it was a lifeline.
+:::
+
+::: {.col-md-6}
+![Historic photograph placeholder](images/history-placeholder.jpg){.img-fluid .rounded shadow-sm}
+
+*Archival imagery representing the ship and the Cape May rescue (placeholder).*
+:::
+:::
+
+---
+
+## The Monument at a Glance
+
+<section class="section-muted p-4 rounded-3 mt-4">
+
+The planned monument is a 24-foot cor-ten steel installation that evokes the forward bow of USS *Jacob Jones* as she appeared in 1942. Leaning at a dramatic angle and open to the sky, the structure invites visitors to walk through a symbolic torpedo impact point—a powerful sensory experience linking past and present.
+
+<div class="card-grid mt-4">
+
+<div class="card-ghost">
+### Cor-Ten Steel Armor  
+Weathering steel echoes naval armor and the passage of time, developing a rich patina that deepens with the elements.
+</div>
+
+<div class="card-ghost">
+### Walk-Through Torpedo Impact  
+A circular aperture invites visitors to step through the symbolic point of impact, physically entering the story.
+</div>
+
+<div class="card-ghost">
+### Nighttime Beacon  
+Discreet ground lighting turns the monument into a glowing presence after dark—a beacon over the water and a reminder of sacrifice.
+</div>
+
+</div>
+
+</section>
+
+---
+
+## The History Behind the Monument
+
+<section class="section-dark p-4 rounded-3 mt-4">
+
+### USS *Jacob Jones* (DD-130): Service & Sacrifice
+
+<div class="timeline mt-3">
+
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+**1920** – USS *Jacob Jones* is commissioned and begins a career spanning more than two decades.
+</div>
+
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+**1930s** – She serves in neutrality patrols and Atlantic operations during a time of mounting global tension.
+</div>
+
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+**December 1941** – The U.S. enters World War II; *Jacob Jones* assumes convoy and anti-submarine duty along the East Coast.
+</div>
+
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+**February 28, 1942** – Torpedoed by German submarine U-578 off Cape May; the ship sinks in less than five minutes.
+</div>
+
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+**Rescue** – Cape May Coast Guardsmen respond in darkness and perilous seas to save survivors.
+</div>
+
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+**Today** – A community-led effort is underway to build the monument her crew and rescuers deserve.
+</div>
+
+</div>
+
+<div class="mt-4">
+<a href="history.qmd" class="btn btn-outline-light btn-lg">Read the Full History</a>
+</div>
+
+</section>
+
+---
+
+## Get Involved
+
+<div class="wave-divider"></div>
+
+This is a community-built monument—powered by individuals, families, veterans, organizations, and businesses who believe in honoring service and preserving local history.
+
+<div class="card-grid mt-3">
+
+<div class="card-ghost">
+### Donate
+Make a one-time or recurring gift that helps bring the monument to life.  
+[Give Now](donate.qmd)
+</div>
+
+<div class="card-ghost">
+### Sponsor a Feature
+Support interpretive panels, lighting, or major structural elements.  
+[Sponsorship Opportunities](get-involved.qmd)
+</div>
+
+<div class="card-ghost">
+### Honor a Veteran
+Help shape the Veterans Honor Wall and remember those who served.  
+[Submit a Name](get-involved.qmd#veterans-honor-wall)
+</div>
+
+<div class="card-ghost">
+### Volunteer or Host an Event
+Join the campaign, share the story, and build community support.  
+[Get Involved](get-involved.qmd)
+</div>
+
+</div>
+
+---
+
+## Stay Connected
+
+<section class="section-muted p-4 rounded-3 mt-4">
+
+### Follow the Journey
+
+Stay informed about design updates, fundraising milestones, community events, and press coverage as the project moves forward.
+
+- [Read the latest news](news.qmd)  
+- Join our email list (coming soon)  
+- Follow us on social media (links to be added)
+
+</section>

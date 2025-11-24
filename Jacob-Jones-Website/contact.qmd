@@ -1,0 +1,41 @@
+---
+title: "Contact"
+---
+
+# Contact
+
+We welcome questions, ideas, and connections as the USS *Jacob Jones* Monument Project moves forward.
+
+<hr class="steel-divider">
+
+## General Inquiries
+
+For general information about the project:
+
+- Email: **info@example.org**
+
+## Giving & Sponsorship
+
+For questions about donations, sponsorship opportunities, or naming:
+
+- Email: **giving@example.org**
+
+## Media & Press
+
+For interviews, background information, or press materials:
+
+- Email: **media@example.org**
+
+## Volunteering & Events
+
+To volunteer or discuss hosting an informational or fundraising event:
+
+- Email: **volunteer@example.org**
+
+---
+
+## Contact Form (Optional)
+
+> If you add a form service or custom Quarto extensions, you can embed a form here.  
+> For now, please contact us via email.
+

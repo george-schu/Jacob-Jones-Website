@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "USS Jacob Jones Monument Project"
+  # site-url: "https://your-site.com"
+  navbar:
+    background: jacob-navy
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "The Design"
+        href: design.qmd
+      - text: "The History"
+        href: history.qmd
+      - text: "Get Involved"
+        href: get-involved.qmd
+      - text: "Donate"
+        href: donate.qmd
+      - text: "News"
+        href: news.qmd
+      - text: "Committee"
+        href: committee.qmd
+      - text: "Contact"
+        href: contact.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    smooth-scroll: true
+    page-layout: full
+
+resources:
+  - images/

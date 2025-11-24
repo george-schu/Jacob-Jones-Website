@@ -1,0 +1,261 @@
+// /* css styles */
+// /* Base theme override for USS Jacob Jones Monument site */
+
+// /* Color palette */
+// $jj-cor-ten: #A6491C;        /* cor-ten rust */
+// $jj-navy-steel: #1F2A38;     /* deep navy-steel */
+// $jj-battleship: #717A83;     /* battleship gray */
+// $jj-white: #F2F4F5;          /* coast guard white */
+// $jj-ocean: #3F5973;          /* ocean blue */
+// $jj-deck-black: #0E0F11;     /* deck plate black */
+
+// /* Apply palette to Bootstrap variables */
+// $primary:   $jj-cor-ten;
+// $secondary: $jj-ocean;
+// $dark:      $jj-navy-steel;
+// $light:     $jj-white;
+// $body-bg:   #ffffff;
+// $body-color:$jj-navy-steel;
+
+// /* Import a Bootstrap theme base (cosmo already loaded by Quarto) */
+// @import "bootstrap/scss/bootstrap";
+
+// /* Typography tweaks */
+// body {
+//   font-family: "Source Sans Pro", system-ui, -apple-system, BlinkMacSystemFont,
+//                "Segoe UI", sans-serif;
+//   line-height: 1.6;
+// }
+
+// h1, h2, h3, h4 {
+//   font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont,
+//                "Segoe UI", sans-serif;
+//   letter-spacing: 0.03em;
+// }
+
+// .monospaced,
+// .coords {
+//   font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+//                Consolas, "Liberation Mono", "Courier New", monospace;
+// }
+
+// /* Hero section */
+// .hero {
+//   position: relative;
+//   padding: 5rem 1.5rem 4rem 1.5rem;
+//   color: $jj-white;
+//   background: linear-gradient(
+//       135deg,
+//       rgba(15, 19, 26, 0.94),
+//       rgba(16, 22, 34, 0.96)
+//     ),
+//     url("images/hero-placeholder.jpg") center/cover no-repeat;
+//   text-align: center;
+// }
+
+// .hero .hero-title {
+//   font-size: clamp(2.5rem, 4vw, 3.5rem);
+//   text-transform: uppercase;
+// }
+
+// .hero .hero-subtitle {
+//   font-size: 1.15rem;
+//   max-width: 40rem;
+//   margin: 1rem auto 2rem auto;
+//   color: rgba(242, 244, 245, 0.85);
+// }
+
+// .hero .hero-buttons .btn {
+//   margin: 0.3rem 0.4rem;
+// }
+
+// .hero-coords {
+//   position: absolute;
+//   top: 1rem;
+//   left: 1.5rem;
+//   font-size: 0.8rem;
+//   color: rgba(242, 244, 245, 0.75);
+// }
+
+// /* Section styling */
+// .section-muted {
+//   background-color: $jj-white;
+//   border-top: 1px solid rgba(0,0,0,0.03);
+//   border-bottom: 1px solid rgba(0,0,0,0.03);
+// }
+
+// .section-dark {
+//   background-color: $jj-navy-steel;
+//   color: $jj-white;
+// }
+
+// .section-dark a {
+//   color: lighten($jj-cor-ten, 5%);
+// }
+
+// /* Dividers */
+// .steel-divider {
+//   border: none;
+//   height: 2px;
+//   max-width: 4rem;
+//   margin: 0.5rem 0 1.5rem 0;
+//   background: linear-gradient(to right, $jj-cor-ten, transparent);
+// }
+
+// /* Card grids */
+// .card-grid {
+//   display: grid;
+//   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+//   gap: 1.25rem;
+// }
+
+// .card-ghost {
+//   border-radius: 0.75rem;
+//   border: 1px solid rgba(0,0,0,0.02);
+//   padding: 1.25rem;
+//   background: #ffffff;
+//   box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+// }
+
+// .card-ghost-dark {
+//   border-radius: 0.75rem;
+//   padding: 1.25rem;
+//   background: rgba(255,255,255,0.02);
+//   border: 1px solid rgba(255,255,255,0.08);
+// }
+
+// /* Timeline */
+// .timeline {
+//   position: relative;
+//   margin-left: 1.5rem;
+//   padding-left: 1.5rem;
+//   border-left: 2px solid rgba(255,255,255,0.3);
+// }
+
+// .timeline-item {
+//   margin-bottom: 1.5rem;
+//   position: relative;
+// }
+
+// .timeline-dot {
+//   position: absolute;
+//   left: -1.1rem;
+//   top: 0.2rem;
+//   width: 0.6rem;
+//   height: 0.6rem;
+//   border-radius: 50%;
+//   background: $jj-cor-ten;
+//   box-shadow: 0 0 0 4px rgba(166,73,28,0.3);
+// }
+
+// /* Donor tiers */
+// .donor-tier {
+//   border-radius: 0.75rem;
+//   padding: 1.25rem 1.5rem;
+//   margin-bottom: 1rem;
+// }
+
+// .donor-tier-supporter {
+//   background-color: $jj-white;
+//   border: 1px solid rgba(0,0,0,0.05);
+// }
+
+// .donor-tier-friend {
+//   background-color: $jj-ocean;
+//   color: $jj-white;
+// }
+
+// .donor-tier-partner {
+//   background-color: #ffffff;
+//   border: 1px solid $jj-cor-ten;
+// }
+
+// .donor-tier-crew {
+//   background-color: $jj-cor-ten;
+//   color: $jj-white;
+// }
+
+// .donor-tier-bow {
+//   background-color: $jj-navy-steel;
+//   color: $jj-white;
+// }
+
+// .donor-tier-founders {
+//   background: radial-gradient(circle at top left, $jj-cor-ten 0, $jj-deck-black 60%);
+//   color: $jj-white;
+// }
+
+// /* Footer tweaks */
+// .quarto-footer {
+//   background-color: $jj-navy-steel !important;
+//   color: $jj-white !important;
+//   border-top: 1px solid rgba(255,255,255,0.15);
+// }
+
+// /* Small wave divider */
+// .wave-divider {
+//   width: 60px;
+//   height: 8px;
+//   border-radius: 999px;
+//   background: linear-gradient(to right, $jj-ocean, $jj-cor-ten);
+//   margin: 0.75rem 0 1.5rem 0;
+// }
+
+
+/*-- scss:defaults --*/
+
+// Color palette
+$jacob-corten: #A6491C;
+$jacob-navy: #1F2A38;
+$jacob-gray: #717A83;
+$jacob-ocean: #3F5973;
+$jacob-white: #F2F4F5;
+
+// Override Bootstrap theme variables
+$primary: $jacob-corten;
+$navbar-bg: $jacob-navy;
+$navbar-fg: $jacob-white;
+$navbar-hl: lighten($jacob-corten, 10%);
+$body-bg: $jacob-white;
+$body-color: $jacob-navy;
+$link-color: $jacob-corten;
+
+/*-- scss:rules --*/
+
+// Hero banner spacing
+.hero {
+  padding: 4rem 2rem;
+  background-color: $jacob-navy;
+  color: $jacob-white;
+  border-bottom: 6px solid $jacob-corten;
+}
+
+.hero h1 {
+  font-weight: 700;
+  color: $jacob-white;
+}
+
+.cta-btn {
+  background-color: $jacob-corten;
+  color: white !important;
+  padding: 0.7rem 1.4rem;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.cta-btn:hover {
+  background-color: darken($jacob-corten, 8%);
+}
+
+// Footer
+.footer {
+  background: $jacob-navy;
+  color: $jacob-white;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+.footer a {
+  color: lighten($jacob-corten, 15%);
+}

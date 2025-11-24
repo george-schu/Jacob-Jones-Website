@@ -1,0 +1,61 @@
+---
+title: "News & Updates"
+---
+
+# News & Updates
+
+Follow the journey of the USS *Jacob Jones* Monument Project as we move from concept to construction to dedication.
+
+<hr class="steel-divider">
+
+> **Note:** The items below are placeholders. Replace with real posts as they become available.
+
+<div class="card-grid mt-3">
+
+<div class="card-ghost">
+### Project Launch Announcement
+**Date:** Month Day, Year  
+
+A community-led effort is underway to create a permanent monument in Cape May honoring USS *Jacob Jones*, her crew, and the local rescue.  
+
+[Read More](#)
+</div>
+
+<div class="card-ghost">
+### Design Concept Unveiled
+**Date:** Month Day, Year  
+
+The committee shares early design renderings featuring a 24-foot cor-ten steel bow form with a walk-through torpedo aperture.  
+
+[Read More](#)
+</div>
+
+<div class="card-ghost">
+### Community Information Session
+**Date:** Month Day, Year  
+
+Residents, veterans, and visitors are invited to learn more about the history of USS *Jacob Jones* and the monument project.  
+
+[Read More](#)
+</div>
+
+</div>
+
+---
+
+## Stay Informed
+
+<section class="section-muted p-4 rounded-3 mt-4">
+
+### Email Updates
+
+Sign up to receive periodic updates on:
+
+- Design milestones  
+- Fundraising progress  
+- Public events and presentations  
+- Dedication plans  
+
+> **Email signup form will be embedded here.**
+
+</section>
